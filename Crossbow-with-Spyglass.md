@@ -1,4 +1,4 @@
-Like Crossbow, but allows zooming by holding Shift.
+Crossbow with Spyglass is a ranged weapon similar to Crossbow, which allows zooming by crouching.
 
 ### Crafting recipe:
 ![](https://i.imgur.com/cjEGQeY.png)
