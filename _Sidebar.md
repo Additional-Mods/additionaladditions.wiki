@@ -7,6 +7,7 @@
     * [Copper Patina](https://github.com/Dqu1J/additionaladditions/wiki/Copper-Patina)
     * [Glow Stick](https://github.com/Dqu1J/additionaladditions/wiki/Glow-Sticks)
     * [Mysterious Bag](https://github.com/Dqu1J/additionaladditions/wiki/Mysterious-Bag)
+    * [Depth Meter](https://github.com/Dqu1J/additionaladditions/wiki/Depth-Meter)
     * [Rope](https://github.com/Dqu1J/additionaladditions/wiki/Rope)
 * Armor and Tools
     * [Rose Gold](https://github.com/Dqu1J/additionaladditions/wiki/Rose-Gold)
