@@ -12,3 +12,7 @@ Enchantability: 17
 ![](https://i.imgur.com/dpaNeRJ.png)
 
 Other gold items can be used. (Except ingots)
+
+### Screenshots:
+Rose Gold Armor on a Armor Stand
+![](https://i.imgur.com/K6dCLgX.png)
