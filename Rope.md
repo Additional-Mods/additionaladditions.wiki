@@ -1,5 +1,6 @@
-Ropes can be used to climb. They can be placed on the bottom of the block, or on the side.  
-They will break without support.  
+Ropes is a climbable block that allows player to climb upwards and downwards.  
+It can only be placed on bottom or side sides of solid blocks, or below other Rope blocks.  
+It will break without supporting blocks.  
 
 ![](https://i.imgur.com/pk9oOpM.png)
 
