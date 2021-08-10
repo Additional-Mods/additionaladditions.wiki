@@ -1,5 +1,5 @@
-Trident Shard is a new item that can be used to craft a Trident.  
-It is dropped by Elder Guardian with 33% probability.  
+Trident Shard is an item, used primary to craft a Trident.  
+It is obtainable by killing a Elder Guardian, which will drop Trident Shard with 33% probability.  
 
 ### Usage:
 ![](https://i.imgur.com/PjSyqas.png)
