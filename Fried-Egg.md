@@ -1,2 +1,3 @@
-Fried Eggs can be obtained from cooking an egg in a furnace.  
-They restore 6 hunger points and 5.2 saturation points.  
+Fried Egg is a food item.
+It restores 6 hunger points and 5.2 saturation points.
+Obtainable by cooking an egg in a furnace, campfire or a smoker.
