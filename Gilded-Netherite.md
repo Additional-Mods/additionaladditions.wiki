@@ -8,6 +8,7 @@ Armor Protection: 3 | 6 | 8 | 3
 Armor Toughness: 2.5  
 Armor Knockback Protection: 1  
 Enchantability: 24  
+Repair ingredient: Netherite Ingot  
 
 ### Crafting recipe:
 ![](https://i.imgur.com/9qdg1Q8.png)
