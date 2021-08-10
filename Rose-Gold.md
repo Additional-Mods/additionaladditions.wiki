@@ -7,6 +7,7 @@ Armor Protection: 2 | 6 | 7 | 2
 Armor Toughness: 1  
 Armor Knockback Protection: 0  
 Enchantability: 17  
+Repair ingredient: Copper Ingot  
 
 ### Crafting recipe:
 ![](https://i.imgur.com/dpaNeRJ.png)
