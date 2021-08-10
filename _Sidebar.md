@@ -6,7 +6,7 @@
     * [Crossbow with Spyglass](https://github.com/Dqu1J/additionaladditions/wiki/Crossbow-with-Spyglass)
     * [Copper Patina](https://github.com/Dqu1J/additionaladditions/wiki/Copper-Patina)
     * [Glow Stick](https://github.com/Dqu1J/additionaladditions/wiki/Glow-Sticks)
-    * [Mysterious Bag](https://github.com/Dqu1J/additionaladditions/wiki/Mysterious-Bag)
+    * [Mysterious Bundle](https://github.com/Dqu1J/additionaladditions/wiki/Mysterious-Bag)
     * [Depth Meter](https://github.com/Dqu1J/additionaladditions/wiki/Depth-Meter)
     * [Rope](https://github.com/Dqu1J/additionaladditions/wiki/Rope)
 * Armor and Tools
