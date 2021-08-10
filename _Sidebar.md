@@ -1,0 +1,23 @@
+* [Home](https://github.com/Dqu1J/additionaladditions/wiki)
+* Items
+    * [Wrench](https://github.com/Dqu1J/additionaladditions/wiki/Wrench)
+    * [Watering Can](https://github.com/Dqu1J/additionaladditions/wiki/Watering-Can)
+    * [Trident Shard](https://github.com/Dqu1J/additionaladditions/wiki/Trident-Shard)
+    * [Crossbow with Spyglass](https://github.com/Dqu1J/additionaladditions/wiki/Crossbow-with-Spyglass)
+    * [Copper Patina](https://github.com/Dqu1J/additionaladditions/wiki/Copper-Patina)
+    * [Glow Stick](https://github.com/Dqu1J/additionaladditions/wiki/Glow-Sticks)
+    * [Mysterious Bag](https://github.com/Dqu1J/additionaladditions/wiki/Mysterious-Bag)
+    * [Rope](https://github.com/Dqu1J/additionaladditions/wiki/Rope)
+* Armor and Tools
+    * [Rose Gold](https://github.com/Dqu1J/additionaladditions/wiki/Rose-Gold)
+    * [Gilded Netherite](https://github.com/Dqu1J/additionaladditions/wiki/Gilded-Netherite)
+* Blocks
+    * [Amethyst Lamp](https://github.com/Dqu1J/additionaladditions/wiki/Amethyst-Lamp)
+* Enchantments
+    * [Precision](https://github.com/Dqu1J/additionaladditions/wiki/Precision)
+    * [Speed](https://github.com/Dqu1J/additionaladditions/wiki/Speed)
+* [Potions](https://github.com/Dqu1J/additionaladditions/wiki/Potions)
+* Foods
+    * [Fried Egg](https://github.com/Dqu1J/additionaladditions/wiki/Fried-Egg)
+    * [Honeyed Apple](https://github.com/Dqu1J/additionaladditions/wiki/Honeyed-Apple)
+    * [Sweet Berry Pie](https://github.com/Dqu1J/additionaladditions/wiki/Sweet-Berry-Pie)
