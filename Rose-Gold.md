@@ -1,5 +1,12 @@
 A new alloy of Gold and Copper. Upgrade Golden items on a Smithing Table with a Copper Ingot to get those.  
-Between Iron and Diamond tools in progression.  
+
+Tier: Between Iron and Diamond.  
+Tool Durability: 900  
+Armor Durability: 264 | 384 | 360 | 312  
+Armor Protection: 2 | 6 | 7 | 2  
+Armor Toughness: 1  
+Armor Knockback Protection: 0  
+Enchantability: 17  
 
 ### Crafting recipe:
 ![](https://i.imgur.com/dpaNeRJ.png)
