@@ -5,4 +5,4 @@ It will break without supporting blocks.
 ![](https://i.imgur.com/pk9oOpM.png)
 
 ### Crafting recipe:
-![](https://i.imgur.com/bU35Gei.png)
+![](https://i.imgur.com/wfS0ZcP.png)
