@@ -9,6 +9,8 @@
     * [Mysterious Bundle](https://github.com/Dqu1J/additionaladditions/wiki/Mysterious-Bundle)
     * [Depth Meter](https://github.com/Dqu1J/additionaladditions/wiki/Depth-Meter)
     * [Rope](https://github.com/Dqu1J/additionaladditions/wiki/Rope)
+    * [Pocket Jukebox](https://github.com/Dqu1J/additionaladditions/wiki/Pocket-Jukebox)
+    * [Gold Ring](https://github.com/Dqu1J/additionaladditions/wiki/Gold-Ring)
 * Armor and Tools
     * [Rose Gold](https://github.com/Dqu1J/additionaladditions/wiki/Rose-Gold)
     * [Gilded Netherite](https://github.com/Dqu1J/additionaladditions/wiki/Gilded-Netherite)
