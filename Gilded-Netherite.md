@@ -11,6 +11,11 @@ Enchantability: 24
 Repair ingredient: Netherite Ingot  
 
 ### Crafting recipe:
+When GOLD RINGs are enabled:  
+![](https://i.imgur.com/fWsuTxa.png)
+  
+  
+When GOLD RINGs are disabled:  
 ![](https://i.imgur.com/9qdg1Q8.png)
 
 Other Netherite items may be used (except ingots and scrap)
