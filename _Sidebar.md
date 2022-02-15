@@ -19,7 +19,6 @@
 * Enchantments
     * [Precision](https://github.com/Dqu1J/additionaladditions/wiki/Precision)
     * [Speed](https://github.com/Dqu1J/additionaladditions/wiki/Speed)
-* [Potions](https://github.com/Dqu1J/additionaladditions/wiki/Potions)
 * [Music Discs](https://github.com/Dqu1J/additionaladditions/wiki/Music-Discs)
 * Foods
     * [Fried Egg](https://github.com/Dqu1J/additionaladditions/wiki/Fried-Egg)
