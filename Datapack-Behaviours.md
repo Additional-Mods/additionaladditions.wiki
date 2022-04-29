@@ -13,11 +13,11 @@ Structure of an example datapack that modifies the stats of gilded netherite che
 # How to
 All behaviours go in `data/additionaladditions/behaviour` folder of your datapack.  
 
+# Materials: What and how you can customize
+Those behaviours go in a subfolder named with the material name of the armor/tool material you want to customize.  
 For example, if you want to modify the stats of gilded netherite, create a folder called `gilded_netherite` inside the behaviour folder.  
 For example, if you want to modify the stats of rose gold, create a folder called `rose_gold` inside the behaviour folder.  
 
-# Materials: What and how you can customize
-Those behaviours go in a subfolder named with the material name of the armor/tool material you want to customize.  
 Here are some properties:  
 
 | Property Name | Applies to | Description | Value type |
