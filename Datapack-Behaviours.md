@@ -31,7 +31,7 @@ Here are some properties:
 | `mining_speed` | Tools | Changes the item's mining speed | Float |
 
 Those properties go into the json behaviour file you created.  
-Speaking of those, you'll also need names of them! Right, here they are  
+Speaking of files, you'll also need names of them! Right, here they are  
 
 | Behaviour/File Name | Applies To | Type (above table) |
 | ------------------- | ---------- | ------------------ |
