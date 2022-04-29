@@ -3,7 +3,7 @@
 Since 4.0.0, modpack developers can customize even more aspects of Additional Additions with behaviours.
 Behaviours currently can customize tool and armor stats.
 
-### What are behaviours? Those are little json files that you'll need to write. Where do they go? In a datapack!
+### What are behaviours? Those are json files that you'll need to write. Where do they go? In a datapack.
 
 # 
 
