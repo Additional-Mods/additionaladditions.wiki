@@ -16,6 +16,7 @@
     * [Gilded Netherite](https://github.com/Dqu1J/additionaladditions/wiki/Gilded-Netherite)
 * Blocks
     * [Amethyst Lamp](https://github.com/Dqu1J/additionaladditions/wiki/Amethyst-Lamp)
+    * [Patina Block](https://github.com/Dqu1J/additionaladditions/wiki/Patina-Block)
 * Enchantments
     * [Precision](https://github.com/Dqu1J/additionaladditions/wiki/Precision)
     * [Speed](https://github.com/Dqu1J/additionaladditions/wiki/Speed)
