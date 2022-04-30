@@ -25,4 +25,5 @@
     * [Fried Egg](https://github.com/Dqu1J/additionaladditions/wiki/Fried-Egg)
     * [Honeyed Apple](https://github.com/Dqu1J/additionaladditions/wiki/Honeyed-Apple)
     * [Sweet Berry Pie](https://github.com/Dqu1J/additionaladditions/wiki/Sweet-Berry-Pie)
+    * [Haste Potions](https://github.com/Dqu1J/additionaladditions/wiki/Haste-Potions)
 * [Behaviours (for modpack devs)](https://github.com/Dqu1J/additionaladditions/wiki/Datapack-Behaviours)
