@@ -1,4 +1,5 @@
-A new alloy of Gold and Copper. Upgrade Golden items on a Smithing Table with a Copper Ingot to get those.  
+A new alloy of Gold and Copper. Upgrade Iron items on a Smithing Table with Rose Gold alloys to get those.  
+Rose Gold alloys are craftable with 4 gold and 4 copper ingots.
 
 Tier: Between Iron and Diamond.  
 Tool Durability: 900  
@@ -10,9 +11,9 @@ Enchantability: 17
 Repair ingredient: Copper Ingot  
 
 ### Crafting recipe:
-![](https://i.imgur.com/dpaNeRJ.png)
+![](https://i.imgur.com/XKKWVF0.png)
 
-Other gold items can be used. (Except ingots)
+Other iron items can be used. (Except ingots)
 
 ### Screenshots:
 Rose Gold Armor on a Armor Stand
