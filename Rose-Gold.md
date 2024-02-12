@@ -10,6 +10,8 @@ Armor Knockback Protection: 0
 Enchantability: 17  
 Repair ingredient: Copper Ingot  
 
+You also would need Rose Gold Upgrades. You can find them in Underwater Ruins, Pillager Outposts, or Mineshaft chests. You can craft new ones by placing one cobblestone in the middle of the crafting table, one rose gold upgrade above it, and filling the rest of the slots with iron ingots.
+
 ### Crafting recipe:
 ![](https://i.imgur.com/XKKWVF0.png)
 
