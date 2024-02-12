@@ -10,13 +10,10 @@ Armor Knockback Protection: 1
 Enchantability: 24  
 Repair ingredient: Netherite Ingot  
 
+You also would need Gilded Netherite Upgrades. You can find them in Ruined Portal chests. You can craft new ones by placing one blackstone in the middle of the crafting table, one gilded netherite upgrade above it, and filling the rest of the slots with diamonds.
+
 ### Crafting recipe:
-When GOLD RINGs are enabled:  
 ![](https://i.imgur.com/fWsuTxa.png)
-  
-  
-When GOLD RINGs are disabled:  
-![](https://i.imgur.com/9qdg1Q8.png)
 
 Other Netherite items may be used (except ingots and scrap)
 
