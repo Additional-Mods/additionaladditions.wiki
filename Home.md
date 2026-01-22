@@ -1,2 +1,7 @@
-Welcome to the Additional Additions wiki!  
-Additional Additions is a mod that aims to add additional uses for Copper, Amethyst and Glow Ink Sacs as well as other useful additional additions to the game.
+# The wiki is currently WORK IN PROGRESS!
+
+Sorry! 
+
+Writing documentation is Time Consuming, and I wanted to release the update to you as soon as I could. 
+
+For the time being, please feel free to ask any questions on our Discord! https://discord.com/invite/g5a7ZA62t3/
